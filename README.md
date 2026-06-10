@@ -1,8 +1,8 @@
-# RPTemplate
+# TTRPG Campaign Context Template
 
-A contextual repository for an ongoing Dungeons and Dragons game.
+A lightweight Markdown template for maintaining tabletop RPG campaign canon, session history, active threats, and agent-readable context.
 
-This repository is a lightweight canon archive for tabletop campaigns that use agentic tooling. It gives an assistant a compact, current view of the game world without asking it to reread a whole vault, chat log, or campaign notebook every time.
+This repository is meant for later games, public examples, and show-and-tell. It gives a GM or assistant a compact, current view of the game world without asking anyone to reread a whole vault, chat log, or sprawling campaign notebook every time.
 
 The pattern is simple:
 
@@ -12,6 +12,14 @@ The pattern is simple:
 - `Threats.md` tracks active danger clocks, villains, pressure fronts, and consequences.
 - `Context.md` tracks uncertain notes, contradictions, imported material, and ideas not yet promoted to canon.
 - `Sessions/` stores dated session logs as the intake layer before changes are promoted into the canon files.
+
+## Use This Template
+
+1. Click **Use this template** on GitHub, or clone/fork it.
+2. Replace the example Glassbridge material with your own campaign details.
+3. Keep public-safe examples in the repo if players or other GMs may see it.
+4. Put unrevealed secrets, private player notes, and sensitive table material in a private repo or ignored folder.
+5. Commit after each meaningful campaign update so the archive has a clear timeline.
 
 ## Why This Exists
 
@@ -34,6 +42,20 @@ This repo is designed to help an assistant:
 4. Put uncertain material in `Context.md` instead of pretending it is canon.
 5. Commit after each coherent update.
 
+## Repository Layout
+
+```text
+.
+|-- Actors.md
+|-- Anchors.md
+|-- Context.md
+|-- State.md
+|-- Threats.md
+|-- Sessions/
+|   `-- 0000-00-00.md
+`-- AGENTS.md
+```
+
 ## Session Log Shape
 
 Use the example in `Sessions/0000-00-00.md` as a starting point.
@@ -48,10 +70,14 @@ Recommended sections:
 
 ## Agent Instructions
 
-The `AGENTS.md` file tells coding or writing agents how to work with this archive. Customize it for your table's tone, naming conventions, spoilers, safety preferences, and update rules.
+The `AGENTS.md` file tells coding or writing agents how to work with this archive. Customize it for your table's tone, naming conventions, spoiler boundaries, safety preferences, and update rules.
 
 ## Public Template Notes
 
 This repository intentionally uses placeholder examples. Replace them with your own campaign material.
 
 If your live campaign includes player secrets, unrevealed villains, sensitive personal notes, or private table dynamics, keep those in a private repository or excluded folders.
+
+## License
+
+MIT. Use, remix, and adapt the structure for your own tables.
